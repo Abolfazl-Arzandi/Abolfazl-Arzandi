@@ -19,7 +19,7 @@ I work at the intersection of materials science and computation — materials ch
 - [**Face Recognition System**](https://github.com/Abolfazl-Arzandi/face-recognition-system) — real-time face recognition & tracking with activity detection (MediaPipe + dlib)
 - [**VoiceMask**](https://github.com/Abolfazl-Arzandi/voice-changer) — real-time local voice changer with 8 tone presets and clear, intelligible output
 - [**University Tracker**](https://github.com/Abolfazl-Arzandi/university-tracker) — Excel dashboard of 343 universities in 21 countries: funding, fees, deadlines & living costs
-- 🎮 Browser games: [Chess vs AI](https://github.com/Abolfazl-Arzandi/Chess-Game) · [Sky Runner](https://github.com/Abolfazl-Arzandi/flying-game) · [Snake](https://github.com/Abolfazl-Arzandi/Snake-Game) · [Mushroom Collector](https://github.com/Abolfazl-Arzandi/Mushroom-Game)
+- 🎮 Browser games: [Chess vs AI](https://github.com/Abolfazl-Arzandi/Chess-Game) · [Sky Runner](https://github.com/Abolfazl-Arzandi/flying-game) · [Snake](https://github.com/Abolfazl-Arzandi/Snake-Game) · [Mushroom Collector](https://github.com/Abolfazl-Arzandi/Mushroom-Game) · [🚇 Tehran Metro Runner](https://github.com/Abolfazl-Arzandi/Tehran-Metro-Game)
 
 ## 📫 Connect with me
 
