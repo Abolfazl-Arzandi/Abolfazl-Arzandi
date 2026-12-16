@@ -27,3 +27,19 @@ I work at the intersection of materials science and computation — materials ch
 - 💼 LinkedIn: [linkedin.com/in/abolfazlarzandi](https://linkedin.com/in/abolfazlarzandi)
 - 𝕏 Twitter: [@abolfazlarzandi](https://x.com/abolfazlarzandi)
 - 🎓 IUST — B.Sc. Materials Engineering (2021–2027 expected)
+
+## 📊 GitHub stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abolfazl-Arzandi&amp;show_icons=true&amp;hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abolfazl-Arzandi&amp;layout=compact&amp;hide_border=true" alt="Top languages" />
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=Abolfazl-Arzandi&amp;hide_border=true" alt="GitHub streak" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abolfazl-Arzandi/Abolfazl-Arzandi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abolfazl-Arzandi/Abolfazl-Arzandi/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Abolfazl-Arzandi/Abolfazl-Arzandi/output/github-contribution-grid-snake.svg" />
+</picture>
