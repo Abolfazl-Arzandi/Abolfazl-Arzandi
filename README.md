@@ -16,6 +16,9 @@ I work at the intersection of materials science and computation — materials ch
 - [**Tehran Metro Dashboard**](https://github.com/Abolfazl-Arzandi/Tehran-Metro-Stations) — all Tehran Metro stations: browser, Leaflet map, nearest-station finder (React + TypeScript, RTL)
 - [**Cloudflare Chat App**](https://github.com/Abolfazl-Arzandi/cloudflare-chat-app) — realtime chat rooms with Durable Objects & WebSockets
 - [**System Monitor**](https://github.com/Abolfazl-Arzandi/System-Monitor) — local Flask + psutil system monitor with a REST API
+- [**Face Recognition System**](https://github.com/Abolfazl-Arzandi/face-recognition-system) — real-time face recognition & tracking with activity detection (MediaPipe + dlib)
+- [**VoiceMask**](https://github.com/Abolfazl-Arzandi/voice-changer) — real-time local voice changer with 8 tone presets and clear, intelligible output
+- [**University Tracker**](https://github.com/Abolfazl-Arzandi/university-tracker) — Excel dashboard of 343 universities in 21 countries: funding, fees, deadlines & living costs
 - 🎮 Browser games: [Chess vs AI](https://github.com/Abolfazl-Arzandi/Chess-Game) · [Sky Runner](https://github.com/Abolfazl-Arzandi/flying-game) · [Snake](https://github.com/Abolfazl-Arzandi/Snake-Game) · [Mushroom Collector](https://github.com/Abolfazl-Arzandi/Mushroom-Game)
 
 ## 📫 Connect with me
